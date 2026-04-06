@@ -1,0 +1,143 @@
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  border: 1px solid var(--border);
+  transition: all 0.2s;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.balance-card {
+  background: var(--text-primary);
+  color: var(--bg);
+  border-color: transparent;
+}
+
+.income-card {
+  background: var(--accent-light);
+  border-color: transparent;
+}
+
+.expense-card {
+  background: var(--danger-light);
+  border-color: transparent;
+}
+
+.card-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  opacity: 0.6;
+  margin-bottom: 6px;
+}
+
+.balance-card .card-label {
+  color: var(--bg);
+}
+
+.card-value {
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.income-value {
+  color: var(--accent);
+}
+.expense-value {
+  color: var(--danger);
+}
+
+.card-note {
+  font-size: 12px;
+  opacity: 0.55;
+}
+.balance-card .card-note {
+  color: var(--bg);
+}
+
+.chart-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+.chart-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Recent transactions */
+.recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.recent-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+.recent-item:last-child {
+  border-bottom: none;
+}
+
+.recent-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.recent-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  background: var(--surface2);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.recent-desc {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+.recent-meta {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.recent-amount {
+  font-weight: 600;
+  font-size: 14px;
+}
+.income-val {
+  color: var(--accent);
+}
+.expense-val {
+  color: var(--danger);
+}
+
+@media (max-width: 900px) {
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+}
